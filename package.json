@@ -1,0 +1,52 @@
+{
+  "name": "muratovvisual",
+  "version": "0.2.1",
+  "description": "CLI для генерации фото/видео/аудио через KIE API (kie.ai). Ноль зависимостей, живой реестр моделей.",
+  "type": "module",
+  "bin": {
+    "muratovvisual": "./bin/muratovvisual.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "audit:registry": "node scripts/audit-registry.mjs"
+  },
+  "keywords": [
+    "kie.ai",
+    "ai",
+    "image-generation",
+    "video-generation",
+    "audio-generation",
+    "text-to-image",
+    "image-to-video",
+    "text-to-speech",
+    "nano-banana",
+    "seedance",
+    "suno",
+    "veo3",
+    "agent-skill",
+    "cli"
+  ],
+  "author": "Azamat Muratov",
+  "license": "MIT",
+  "homepage": "https://github.com/Azamat1st/MuratovVisual#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Azamat1st/MuratovVisual.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Azamat1st/MuratovVisual/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
